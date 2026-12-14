@@ -32,6 +32,17 @@ cmake --build build
 cmake --install build --prefix /usr/local
 ```
 
+## Сборка через пресеты
+
+Сборка с помощью CMakePresets.json:
+
+```bash
+cmake --preset debug          # configure и build в папку build/debug
+cmake --preset release      # configure и build в папку build/release
+cmake --preset relwithdebinfo  # configure и build в папку build/relwithdebinfo
+cmake --build --preset build-debug   # build с preset debug
+cmake --build --preset build-release # build с preset release
+```
 ## API Reference
 
 Краткий список публичных методов и свойств:

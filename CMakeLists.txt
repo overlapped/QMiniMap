@@ -19,11 +19,18 @@ endif()
 
 option(QMINIMAP_BUILD_EXAMPLES "Build QMiniMap examples" ${_qminimap_top_level})
 option(QMINIMAP_INSTALL "Install QMiniMap" ${_qminimap_top_level})
+option(QMINIMAP_BUILD_TESTS "Build QMiniMap tests" ${_qminimap_top_level})
 
 add_subdirectory(src)
 
 if(QMINIMAP_BUILD_EXAMPLES)
     add_subdirectory(examples/BasicView)
+endif()
+
+# --- Тесты ---
+if(QMINIMAP_BUILD_TESTS)
+    enable_testing()
+    add_subdirectory(tests)
 endif()
 
 # --- Установка и экспорт ---
