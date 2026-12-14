@@ -53,7 +53,7 @@ class QMiniMapView : public QGraphicsView
     void setHitTestTolerance(int tol);
 
   protected:
-    void wheelEvent(QWheelEvent *event) override;
+    void wheelEvent(QWheelEvent* event) override;
     void paintEvent(QPaintEvent* event) override;
     void mousePressEvent(QMouseEvent* event) override;
     void mouseMoveEvent(QMouseEvent* event) override;

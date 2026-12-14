@@ -532,12 +532,14 @@ void QMiniMapView::resetSourceView()
     m_sourceView->fitInView(scene()->sceneRect(), Qt::KeepAspectRatio);
 }
 
-void QMiniMapView::wheelEvent(QWheelEvent *event)
+void QMiniMapView::wheelEvent(QWheelEvent* event)
 {
-    if (m_sourceView && scene()) {
+    if (m_sourceView && scene())
+    {
         const QPointF scenePos = mapToScene(event->position().toPoint());
         const qreal angle = event->angleDelta().y();
-        if (angle != 0) {
+        if (angle != 0)
+        {
             const double factor = (angle > 0) ? 1.15 : (1.0 / 1.15);
             m_sourceView->scale(factor, factor);
             m_sourceView->centerOn(scenePos);
